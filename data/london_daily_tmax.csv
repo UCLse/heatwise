@@ -10648,9 +10648,20 @@ station_id,station,date,tmax_c,tmin_c,tmax_source
 03672,Northolt,2026-11-09,9.4,1.2,ghcnh
 03672,Northolt,2026-11-10,11.0,5.3,ghcnh metar
 03672,Northolt,2026-11-11,10.0,7.0,metar
-03672,Northolt,2026-11-12,8.0,2.0,metar
-03672,Northolt,2026-11-13,8.0,-2.0,metar
-03672,Northolt,2026-11-14,11.0,-5.0,metar
+03672,Northolt,2026-11-12,8.0,1.9,metar ghcnh
+03672,Northolt,2026-11-13,8.0,-2.0,ghcnh
+03672,Northolt,2026-11-14,11.0,-5.0,ghcnh
+03672,Northolt,2026-11-15,12.0,-2.0,ghcnh
+03672,Northolt,2026-11-16,8.0,3.0,ghcnh
+03672,Northolt,2026-11-17,13.7,5.0,ghcnh
+03672,Northolt,2026-11-18,13.0,8.5,ghcnh
+03672,Northolt,2026-11-19,10.0,2.0,ghcnh
+03672,Northolt,2026-11-20,10.2,2.9,ghcnh
+03672,Northolt,2026-11-21,9.4,-0.9,ghcnh
+03672,Northolt,2026-11-22,8.6,2.1,ghcnh
+03672,Northolt,2026-11-23,9.0,-1.0,ghcnh
+03672,Northolt,2026-11-24,7.5,-1.0,ghcnh metar
+03672,Northolt,2026-11-25,6.0,3.0,metar
 03772,London Heathrow,1979-01-01,-3.0,-7.0,ghcnd
 03772,London Heathrow,1979-01-02,2.0,-6.0,ghcnd
 03772,London Heathrow,1979-01-03,2.0,-7.0,isd_lite
@@ -27833,9 +27844,20 @@ station_id,station,date,tmax_c,tmin_c,tmax_source
 03772,London Heathrow,2026-11-09,9.7,3.8,ghcnh
 03772,London Heathrow,2026-11-10,11.0,5.8,ghcnh dwd_poi
 03772,London Heathrow,2026-11-11,10.4,7.7,dwd_poi
-03772,London Heathrow,2026-11-12,8.1,3.0,dwd_poi
-03772,London Heathrow,2026-11-13,8.7,-0.4,dwd_poi
-03772,London Heathrow,2026-11-14,10.5,-2.3,dwd_poi
+03772,London Heathrow,2026-11-12,8.1,2.9,dwd_poi ghcnh
+03772,London Heathrow,2026-11-13,8.0,-0.7,ghcnh
+03772,London Heathrow,2026-11-14,10.0,-2.0,ghcnh
+03772,London Heathrow,2026-11-15,12.0,1.0,ghcnh
+03772,London Heathrow,2026-11-16,8.0,4.0,ghcnh
+03772,London Heathrow,2026-11-17,14.0,5.0,ghcnh
+03772,London Heathrow,2026-11-18,14.0,9.0,ghcnh
+03772,London Heathrow,2026-11-19,9.6,5.0,ghcnh
+03772,London Heathrow,2026-11-20,10.0,5.0,ghcnh
+03772,London Heathrow,2026-11-21,9.8,1.7,ghcnh
+03772,London Heathrow,2026-11-22,9.0,3.3,ghcnh
+03772,London Heathrow,2026-11-23,8.2,1.3,ghcnh
+03772,London Heathrow,2026-11-24,8.0,1.7,ghcnh dwd_poi
+03772,London Heathrow,2026-11-25,6.6,3.5,dwd_poi
 03781,Kenley,2018-01-28,11.9,8.8,dwd_poi
 03781,Kenley,2018-01-29,10.8,2.5,dwd_poi
 03781,Kenley,2018-01-30,8.5,-1.2,dwd_poi
@@ -30874,6 +30896,17 @@ station_id,station,date,tmax_c,tmin_c,tmax_source
 03781,Kenley,2026-11-12,6.7,1.9,dwd_poi
 03781,Kenley,2026-11-13,6.5,-1.6,dwd_poi
 03781,Kenley,2026-11-14,8.8,-1.3,dwd_poi
+03781,Kenley,2026-11-15,10.5,4.2,dwd_poi
+03781,Kenley,2026-11-16,6.6,2.1,dwd_poi
+03781,Kenley,2026-11-17,13.2,5.0,dwd_poi
+03781,Kenley,2026-11-18,11.9,8.1,dwd_poi
+03781,Kenley,2026-11-19,9.5,5.5,dwd_poi
+03781,Kenley,2026-11-20,8.8,2.2,dwd_poi
+03781,Kenley,2026-11-21,10.0,1.1,dwd_poi
+03781,Kenley,2026-11-22,7.1,1.1,dwd_poi
+03781,Kenley,2026-11-23,6.7,-0.4,dwd_poi
+03781,Kenley,2026-11-24,5.8,2.5,dwd_poi
+03781,Kenley,2026-11-25,4.6,1.0,dwd_poi
 EGKB0,Biggin Hill,2025-05-20,20.0,6.0,isd_lite
 EGKB0,Biggin Hill,2025-05-21,17.0,9.0,isd_lite
 EGKB0,Biggin Hill,2025-05-22,14.0,5.0,isd_lite
@@ -31400,6 +31433,17 @@ EGKB0,Biggin Hill,2026-11-08,10.0,3.0,ghcnh
 EGKB0,Biggin Hill,2026-11-09,8.0,2.0,ghcnh
 EGKB0,Biggin Hill,2026-11-10,9.0,5.0,ghcnh metar
 EGKB0,Biggin Hill,2026-11-11,9.0,6.0,metar
+EGKB0,Biggin Hill,2026-11-12,7.0,3.0,metar ghcnh
+EGKB0,Biggin Hill,2026-11-13,6.0,0.0,ghcnh
+EGKB0,Biggin Hill,2026-11-14,8.0,-1.0,ghcnh
+EGKB0,Biggin Hill,2026-11-15,10.0,2.0,ghcnh
+EGKB0,Biggin Hill,2026-11-16,7.0,2.0,ghcnh
+EGKB0,Biggin Hill,2026-11-17,13.0,5.0,ghcnh
+EGKB0,Biggin Hill,2026-11-18,12.0,8.0,ghcnh
+EGKB0,Biggin Hill,2026-11-19,10.0,6.0,ghcnh metar
+EGKB0,Biggin Hill,2026-11-20,9.0,3.0,metar
+EGKB0,Biggin Hill,2026-11-21,10.0,1.0,metar
+EGKB0,Biggin Hill,2026-11-22,7.0,2.0,metar
 EGLC0,London City Airport,2007-09-26,12.0,9.0,isd_lite
 EGLC0,London City Airport,2007-09-27,14.0,8.0,isd_lite
 EGLC0,London City Airport,2007-09-29,17.0,12.0,isd_lite
@@ -37476,3 +37520,14 @@ EGLC0,London City Airport,2026-11-08,10.0,7.0,ghcnh
 EGLC0,London City Airport,2026-11-09,10.0,4.0,ghcnh
 EGLC0,London City Airport,2026-11-10,11.0,6.0,ghcnh metar
 EGLC0,London City Airport,2026-11-11,10.0,8.0,metar
+EGLC0,London City Airport,2026-11-12,8.0,4.0,metar ghcnh
+EGLC0,London City Airport,2026-11-13,8.0,2.0,ghcnh
+EGLC0,London City Airport,2026-11-14,10.0,1.0,ghcnh
+EGLC0,London City Airport,2026-11-15,12.0,3.0,ghcnh
+EGLC0,London City Airport,2026-11-16,8.0,5.0,ghcnh
+EGLC0,London City Airport,2026-11-17,14.0,5.0,ghcnh
+EGLC0,London City Airport,2026-11-18,14.0,10.0,ghcnh
+EGLC0,London City Airport,2026-11-19,11.0,7.0,ghcnh metar
+EGLC0,London City Airport,2026-11-20,11.0,5.0,metar
+EGLC0,London City Airport,2026-11-21,10.0,2.0,metar
+EGLC0,London City Airport,2026-11-22,9.0,5.0,metar
