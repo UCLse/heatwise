@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-11-30T19:15:47+00:00",
+ "generated_utc": "2026-12-07T19:36:59+00:00",
  "sources": {
   "metoffice_station_heathrow": {
    "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/heathrowdata.txt",
    "status": 200,
-   "rows": 946,
+   "rows": 947,
    "first": "1948-1",
-   "last": "2026-10"
+   "last": "2026-11"
   },
   "metoffice_region_SE_tmax": {
    "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Tmax/date/England_SE_and_Central_S.txt",
@@ -210,15 +210,15 @@
     "EGLC0": {
      "name": "London City Airport",
      "years": 20,
-     "rows": 6087,
+     "rows": 6098,
      "model_rows_dropped": 14,
      "sources": {
       "isd_lite": 5421,
       "isd_lite metar": 198,
       "metar isd_lite": 8,
-      "metar": 139,
+      "metar": 137,
       "ghcnh metar": 10,
-      "ghcnh": 310,
+      "ghcnh": 323,
       "metar ghcnh": 1
      },
      "columns": [
@@ -247,19 +247,19 @@
       "200": 25
      },
      "first": "2007-09-26",
-     "last": "2026-11-22"
+     "last": "2026-12-03"
     },
     "EGKB0": {
      "name": "Biggin Hill",
      "years": 2,
-     "rows": 537,
+     "rows": 548,
      "model_rows_dropped": 1597,
      "sources": {
       "isd_lite": 81,
       "isd_lite metar": 15,
-      "metar": 124,
+      "metar": 122,
       "ghcnh metar": 12,
-      "ghcnh": 304,
+      "ghcnh": 317,
       "metar ghcnh": 1
      },
      "columns": [
@@ -288,7 +288,7 @@
       "200": 6
      },
      "first": "2025-05-20",
-     "last": "2026-11-22"
+     "last": "2026-12-03"
     }
    }
   },
