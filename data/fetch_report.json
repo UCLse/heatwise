@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T19:36:59+00:00",
+ "generated_utc": "2026-12-15T01:47:53+00:00",
  "sources": {
   "metoffice_station_heathrow": {
    "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/heathrowdata.txt",
@@ -24,7 +24,7 @@
      200
     ]
    ],
-   "bytes": 837077774,
+   "bytes": 839447693,
    "url": "https://knmi-ecad-assets-prd.s3.amazonaws.com/download/ECA_blend_tx.zip",
    "stations": [
     {
@@ -33,8 +33,8 @@
      "lat": 51.8058,
      "lon": -0.3581,
      "km": 36.8,
-     "rows": 15918,
-     "last": "20261030"
+     "rows": 15946,
+     "last": "20261129"
     },
     {
      "staid": 1859,
@@ -51,8 +51,8 @@
      "lat": 51.4789,
      "lon": -0.4489,
      "km": 22.5,
-     "rows": 17229,
-     "last": "20261031"
+     "rows": 17257,
+     "last": "20261130"
     },
     {
      "staid": 11112,
@@ -60,8 +60,8 @@
      "lat": 51.31,
      "lon": -0.4744,
      "km": 32.6,
-     "rows": 15389,
-     "last": "20261030"
+     "rows": 15416,
+     "last": "20261129"
     }
    ]
   },
@@ -72,7 +72,7 @@
     "03772": {
      "name": "London Heathrow",
      "years": 48,
-     "rows": 17196,
+     "rows": 17207,
      "model_rows_dropped": 11,
      "sources": {
       "ghcnd": 11508,
@@ -84,7 +84,7 @@
       "isd_lite metar dwd_poi": 1,
       "dwd_poi isd_lite metar": 1,
       "dwd_poi metar": 1,
-      "ghcnh": 319,
+      "ghcnh": 330,
       "ghcnh metar": 1,
       "ghcnh dwd_poi": 6,
       "dwd_poi ghcnh": 1
@@ -120,19 +120,19 @@
       "200": 48
      },
      "first": "1979-01-01",
-     "last": "2026-11-25"
+     "last": "2026-12-06"
     },
     "03672": {
      "name": "Northolt",
      "years": 48,
-     "rows": 10663,
+     "rows": 10674,
      "model_rows_dropped": 27,
      "sources": {
       "isd_lite": 10038,
       "isd_lite metar": 155,
       "metar isd_lite": 9,
       "metar": 136,
-      "ghcnh": 318,
+      "ghcnh": 329,
       "ghcnh metar": 6,
       "metar ghcnh": 1
      },
@@ -165,15 +165,15 @@
       "200": 48
      },
      "first": "1979-05-23",
-     "last": "2026-11-25"
+     "last": "2026-12-06"
     },
     "03781": {
      "name": "Kenley",
      "years": 9,
-     "rows": 3049,
+     "rows": 3060,
      "model_rows_dropped": 177,
      "sources": {
-      "dwd_poi": 3049
+      "dwd_poi": 3060
      },
      "columns": [
       "year",
@@ -205,7 +205,7 @@
       "200": 9
      },
      "first": "2018-01-28",
-     "last": "2026-11-25"
+     "last": "2026-12-06"
     },
     "EGLC0": {
      "name": "London City Airport",
@@ -293,13 +293,13 @@
    }
   },
   "forecast": {
-   "dataEnd": "2026-10",
+   "dataEnd": "2026-11",
    "projectYear": 2027,
    "summerMean": {
-    "London average": 15.42,
-    "Heathrow": 20.96,
-    "Wisley": 17.21,
-    "Rothamsted": 8.76
+    "London average": 14.83,
+    "Heathrow": 20.41,
+    "Wisley": 16.69,
+    "Rothamsted": 8.45
    }
   }
  },
