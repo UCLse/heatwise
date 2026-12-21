@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T01:47:53+00:00",
+ "generated_utc": "2026-12-21T06:36:33+00:00",
  "sources": {
   "metoffice_station_heathrow": {
    "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/heathrowdata.txt",
@@ -72,7 +72,7 @@
     "03772": {
      "name": "London Heathrow",
      "years": 48,
-     "rows": 17207,
+     "rows": 17218,
      "model_rows_dropped": 11,
      "sources": {
       "ghcnd": 11508,
@@ -80,11 +80,11 @@
       "isd_lite metar": 25,
       "isd_lite dwd_poi": 28,
       "dwd_poi isd_lite": 7,
-      "dwd_poi": 138,
+      "dwd_poi": 140,
       "isd_lite metar dwd_poi": 1,
       "dwd_poi isd_lite metar": 1,
       "dwd_poi metar": 1,
-      "ghcnh": 330,
+      "ghcnh": 339,
       "ghcnh metar": 1,
       "ghcnh dwd_poi": 6,
       "dwd_poi ghcnh": 1
@@ -120,19 +120,19 @@
       "200": 48
      },
      "first": "1979-01-01",
-     "last": "2026-12-06"
+     "last": "2026-12-17"
     },
     "03672": {
      "name": "Northolt",
      "years": 48,
-     "rows": 10674,
+     "rows": 10685,
      "model_rows_dropped": 27,
      "sources": {
       "isd_lite": 10038,
       "isd_lite metar": 155,
       "metar isd_lite": 9,
-      "metar": 136,
-      "ghcnh": 329,
+      "metar": 138,
+      "ghcnh": 338,
       "ghcnh metar": 6,
       "metar ghcnh": 1
      },
@@ -165,15 +165,15 @@
       "200": 48
      },
      "first": "1979-05-23",
-     "last": "2026-12-06"
+     "last": "2026-12-17"
     },
     "03781": {
      "name": "Kenley",
      "years": 9,
-     "rows": 3060,
+     "rows": 3071,
      "model_rows_dropped": 177,
      "sources": {
-      "dwd_poi": 3060
+      "dwd_poi": 3071
      },
      "columns": [
       "year",
@@ -205,20 +205,20 @@
       "200": 9
      },
      "first": "2018-01-28",
-     "last": "2026-12-06"
+     "last": "2026-12-17"
     },
     "EGLC0": {
      "name": "London City Airport",
      "years": 20,
-     "rows": 6098,
+     "rows": 6109,
      "model_rows_dropped": 14,
      "sources": {
       "isd_lite": 5421,
       "isd_lite metar": 198,
       "metar isd_lite": 8,
-      "metar": 137,
+      "metar": 138,
       "ghcnh metar": 10,
-      "ghcnh": 323,
+      "ghcnh": 333,
       "metar ghcnh": 1
      },
      "columns": [
@@ -247,19 +247,19 @@
       "200": 25
      },
      "first": "2007-09-26",
-     "last": "2026-12-03"
+     "last": "2026-12-14"
     },
     "EGKB0": {
      "name": "Biggin Hill",
      "years": 2,
-     "rows": 548,
+     "rows": 559,
      "model_rows_dropped": 1597,
      "sources": {
       "isd_lite": 81,
       "isd_lite metar": 15,
-      "metar": 122,
+      "metar": 123,
       "ghcnh metar": 12,
-      "ghcnh": 317,
+      "ghcnh": 327,
       "metar ghcnh": 1
      },
      "columns": [
@@ -288,7 +288,7 @@
       "200": 6
      },
      "first": "2025-05-20",
-     "last": "2026-12-03"
+     "last": "2026-12-14"
     }
    }
   },
